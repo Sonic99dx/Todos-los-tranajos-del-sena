@@ -1,0 +1,26 @@
+import tkinter as tk
+
+ventana=tk.Tk()
+ventana.title("Calcular costos")
+ventana.geometry("450x300")
+titulo=tk.Label(ventana, text="Calculadora costos del producto", font=(16))
+titulo.grid(row=0, column=1, columnspan=2, pady=10)
+texto_d=tk.Label(ventana, text="Decoracion")
+texto_d.grid(row=7, column=1)
+decoracion=tk.Entry(ventana)
+decoracion.grid(row=14, column=3)
+texto_d=tk.Label(ventana, text="Musica")
+texto_d.grid(row=14, column=1)
+musica=tk.Entry(ventana)
+musica.grid(row=28, column=3)
+texto_d=tk.Label(ventana, text="Producto de belleza")
+texto_d.grid(row=28, column=1)
+p_b=tk.Entry(ventana)
+p_b.grid(row=7, column=3)
+texto_d=tk.Label(ventana, text="Decoracion1")
+texto_d.grid(row=42, column=1)
+decoracion=tk.Entry(ventana)
+decoracion.grid(row=42, column=3)
+
+
+ventana.mainloop()
